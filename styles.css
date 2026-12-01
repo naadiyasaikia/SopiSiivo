@@ -1,0 +1,263 @@
+
+#calendar {
+    margin: 30px auto;
+    max-width: 1100px;
+    font-family: Arial, sans-serif;
+    color: #263b30;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.calendar-header button {
+    padding: 8px 12px;
+    border: 1px solid #cbd9ce;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.day {
+    min-height: 180px;
+    padding: 10px;
+    background: #f5f8f5;
+    border: 1px solid #dce7de;
+    border-radius: 10px;
+}
+
+.day h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dce7de;
+    font-size: 14px;
+}
+
+.day h3 span {
+    display: block;
+    margin-top: 5px;
+    font-size: 22px;
+}
+
+.shift {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #dff2e4;
+    border-left: 4px solid #39845a;
+    border-radius: 6px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.shift p {
+    margin: 6px 0;
+}
+
+.shift small {
+    color: #52685a;
+}
+
+@media (max-width: 750px) {
+    .calendar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263b30;
+    background: #fff;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 24px;
+    border-bottom: 1px solid #e1e9e2;
+}
+
+.topbar h1 {
+    margin: 0;
+    color: #26734d;
+}
+
+.view-switcher {
+    display: flex;
+    gap: 4px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.view-switcher button,
+.calendar-header button {
+    padding: 9px 12px;
+    border: 1px solid #d5dfd7;
+    background: white;
+    border-radius: 8px;
+}
+
+.view-switcher .active {
+    background: #26734d;
+    color: white;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr) 76px;
+    min-height: calc(100vh - 73px);
+}
+
+.filters {
+    padding: 20px 16px;
+    border-right: 1px solid #e1e9e2;
+}
+
+.filters h2,
+.workers h2 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.filters label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.filters input {
+    accent-color: #26734d;
+}
+
+.calendar {
+    min-width: 0;
+    padding: 20px;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.calendar-header h2 {
+    font-size: 17px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(100px, 1fr));
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.day {
+    min-height: 180px;
+    padding: 10px;
+    border: 1px solid #e1e9e2;
+    border-radius: 10px;
+    background: #f8faf8;
+}
+
+.day h3 {
+    font-size: 13px;
+    margin-top: 0;
+}
+
+.shift {
+    padding: 8px;
+    margin-bottom: 8px;
+    background: #dff2e4;
+    border-left: 3px solid #39845a;
+    border-radius: 6px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.shift p {
+    margin: 7px 0;
+}
+
+.workers {
+    padding: 20px 10px;
+    border-left: 1px solid #e1e9e2;
+    text-align: center;
+}
+
+.workers h2 {
+    font-size: 12px;
+}
+
+.worker {
+    display: block;
+    margin: 14px auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #dff2e4;
+    color: #26734d;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.avatar.blue {
+    background: #dceafa;
+    color: #315d91;
+}
+
+.avatar.peach {
+    background: #f9e5d7;
+    color: #93542e;
+}
+
+.avatar.purple {
+    background: #eee1fa;
+    color: #704b91;
+}
+
+@media (max-width: 800px) {
+    .workspace {
+        grid-template-columns: 135px minmax(0, 1fr) 60px;
+    }
+
+    .calendar {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+    }
+}
