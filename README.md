@@ -2,7 +2,7 @@ SopiSiivo
 
 A shift-management dashboard for a small cleaning company. It shows who is cleaning where and when. When a cleaner calls in sick, it finds a suitable replacement and explains why the other workers can't take the shift.
 
-Live demo: --
+Live demo: https://naadiyasaikia.github.io/SopiSiivo/
 Demo login: username - admin / password - admin
 
 The problem
