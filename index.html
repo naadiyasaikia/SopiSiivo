@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Sign In - SopiSiivo</title>
-    </head>
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - SopiSiivo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="login.js" defer></script>
+</head>
+<body class="login-page">
+    <main class="login-card">
+        <div class="login-logo" aria-hidden="true">S</div>
         <h1>SopiSiivo</h1>
         <h3>Welcome back! Start managing shifts here again.</h3>
-        <div id="login-box">
-        <input type="text" id="username" placeholder="Username">
-        <input type="password" id="password" placeholder="Password">
-        <button id="log_in">Log In</button>
-        </div>
-        <script src="script.js"></script>
-        <link rel="stylesheet" href="styles.css">
-    </body>
-    
-</html>
 
+        <div id="login-box">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Username" autocomplete="username">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password" autocomplete="current-password">
+
+            <button id="log_in" type="button">Log In</button>
+        </div>
+    </main>
+</body>
+</html>
 <!-- username: admin, password: admin -->

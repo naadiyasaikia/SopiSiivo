@@ -24,61 +24,31 @@
         <aside class="filters">
             <h2>Filters</h2>
             <label>
-                <input type="checkbox" id="skill">
-                Skill match
-            </label>
-            <label>
-                <input type="checkbox" id="familiarity">
-                Customer familiarity
+                <input type="checkbox" id="only-cover">
+                Needs cover only
             </label>
         </aside>
+        
         <section class="calendar">
             <div class="calendar-header">
-                <button id="prev-week">←</button>
-                <h2 id="week-label">30 Nov – 6 Dec 2026</h2>
-                <button id="next-week">→</button>
-            </div>
-            <div class="calendar-grid" id="calendar-grid">
-                <div class="day">
-                    <h3>Mon 30</h3>
-                    <div class="shift">
-                        <strong>08:00–12:00</strong>
-                        <p>Anna Korhonen</p>
-                        <small>Lakeview Clinic</small>
-                    </div>
-                </div>
-                <div class="day">
-                    <h3>Tue 1</h3>
-                    <div class="shift">
-                        <strong>09:00–13:00</strong>
-                        <p>Mika Virtanen</p>
-                        <small>Home A</small>
-                    </div>
-                </div>
-                <div class="day"><h3>Wed 2</h3></div>
-                <div class="day"><h3>Thu 3</h3></div>
-                <div class="day"><h3>Fri 4</h3></div>
-                <div class="day"><h3>Sat 5</h3></div>
-                <div class="day"><h3>Sun 6</h3></div>
-            </div>
-            
+            <button id="prev-period" aria-label="Previous period">←</button>
+            <h2 id="period-label"></h2>
+            <button id="next-period" aria-label="Next period">→</button>
+        </div>
+
+        <div id="calendar-grid" class="calendar-grid"></div>
         </section>
+
         <aside class="workers">
-            <h2>Available</h2>
-            <button class="worker" title="Anna Korhonen">
-                <span class="avatar">AK</span>
-            </button>
-            <button class="worker" title="Mika Virtanen">
-                <span class="avatar blue">MV</span>
-            </button>
-            <button class="worker" title="Sara Niemi">
-                <span class="avatar peach">SN</span>
-            </button>
-            <button class="worker" title="Leo Laine">
-                <span class="avatar purple">LL</span>
-            </button>
+            <h2>Workers</h2>
+            <div id="workers-list"></div>
         </aside>
     </main>
+    <dialog id="replace-dialog">
+    <h2 id="replace-title"></h2>
+    <div id="replace-body"></div>
+    <button id="close-dialog">Close</button>
+</dialog>
 </body>
 </html>
 
